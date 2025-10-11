@@ -43,7 +43,7 @@
     "@vitejs/plugin-vue": "^5.2.4",
     "@vue/test-utils": "^2.4.6",
     "bumpp": "^10.1.0",
-    "happy-dom": "^17.4.7",
+    "happy-dom": "^20.0.0",
     "tsdown": "^0.11.9",
     "typescript": "^5.8.3",
     "vite": "npm:rolldown-vite@latest",
